@@ -6,6 +6,13 @@ From this project I learned how compression works at a systems level and how to 
 
 ---
 
+## 🚀 Live Demo
+
+- 🌐 Frontend: [https://compression-decompression-portal.netlify.app/](https://compression-decompression-portal.netlify.app/)
+- ⚙️ Backend: [https://compression-decompression-portal-e6ab.onrender.com/](https://compression-decompression-portal-e6ab.onrender.com/)
+
+---
+
 ## ✨ Key Features
 
 ### 📂 File Upload & Handling
