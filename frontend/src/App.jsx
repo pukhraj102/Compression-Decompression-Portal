@@ -26,7 +26,7 @@ function App() {
     formData.append('algorithm', algorithm);
 
     try {
-      const res = await axios.post(`${API_BASE}/api/upload`, formData);
+      const res = await axios.post(`${API_BASE}/api/upload`, formData, { headers: { 'Content-Type': 'multipart/form-data' } });
       setResponse(res.data);
     } catch (err) {
       console.error(err);
@@ -44,7 +44,7 @@ function App() {
     formData.append('algorithm', algorithm);
 
     try {
-      const res = await axios.post(`${API_BASE}/api/decompress`, formData);
+      const res = await axios.post(`${API_BASE}/api/decompress`, formData, { headers: { 'Content-Type': 'multipart/form-data' } });
       setDecompressed(res.data);
     } catch (err) {
       console.error(err);
